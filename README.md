@@ -32,7 +32,6 @@ El plugin contiene instrucciones en Markdown, una imagen y plantillas. No incluy
 
 - `.claude-plugin/plugin.json`: manifiesto y metadatos de publicación.
 - `skills/wired-circuit-designer/SKILL.md`: Skill principal.
-- `assets/icon.png`: icono para la ficha del directorio Anthropic.
 - `LICENSE`: licencia MIT.
 - `references/`: políticas de fuentes.
 - `templates/`: plantillas de solución y pruebas.
