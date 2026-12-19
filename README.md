@@ -1,7 +1,5 @@
 # RoomWired Studio
 
-![RoomWired Studio — icono del plugin](./assets/icon.png)
-
 **Diseñador independiente de circuitos WIRED 2.0 para salas de Habbo Hotel en cliente HTML5.**
 
 RoomWired Studio ayuda a transformar requisitos en circuitos construibles: analiza triggers, condiciones, selectores, variables, señales, efectos, prioridades y flujos de usuarios; prepara inventarios de piezas, cantidades, orden de stacks, configuración campo por campo, diagramas y planes de prueba.
