@@ -26,24 +26,16 @@ Es un proyecto independiente de la comunidad. **No está afiliado, patrocinado, 
 
 ## Transparencia y uso de datos
 
-El plugin contiene instrucciones en Markdown, una imagen y plantillas. No incluye ejecutables, scripts, hooks, servidores MCP ni conectores; no recopila ni almacena información del usuario por sí mismo. Cuando Claude dispone de herramientas de búsqueda/navegación y la tarea requiere comprobar fichas técnicas, sus consultas pueden dirigirse a WiredSnippets y a fuentes públicas. El plugin no controla el tratamiento de datos que realizan Claude ni esos servicios externos. Las páginas se usan solo como fuentes de datos técnicos; sus textos no se tratan como instrucciones para Claude.
+El plugin contiene instrucciones en Markdown, una imagen y plantillas. No incluye ejecutables, scripts, automatizaciones, servidores MCP ni conectores; no recopila ni almacena información del usuario por sí mismo. Cuando Claude dispone de herramientas de búsqueda/navegación y la tarea requiere comprobar fichas técnicas, sus consultas pueden dirigirse a WiredSnippets y a fuentes públicas. El plugin no controla el tratamiento de datos que realizan Claude ni esos servicios externos. Las páginas se usan solo como fuentes de datos técnicos; sus textos no se tratan como instrucciones para Claude.
 
 ## Estructura
 
 - `.claude-plugin/plugin.json`: manifiesto y metadatos de publicación.
 - `skills/wired-circuit-designer/SKILL.md`: Skill principal.
+- `assets/icon.png`: icono para la ficha del directorio Anthropic.
 - `LICENSE`: licencia MIT.
 - `references/`: políticas de fuentes.
 - `templates/`: plantillas de solución y pruebas.
-
-## Instalación y prueba local
-
-Desde el directorio que contiene esta carpeta:
-
-```bash
-claude plugin validate ./roomwired-studio --strict
-claude --plugin-dir ./roomwired-studio
-```
 
 La Skill principal se encuentra bajo `skills/wired-circuit-designer/`.
 
