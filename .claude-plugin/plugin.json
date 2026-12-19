@@ -1,0 +1,20 @@
+{
+  "name": "roomwired-studio",
+  "displayName": "RoomWired Studio",
+  "version": "1.0.0",
+  "description": "Diseña circuitos WIRED 2.0 para Habbo Hotel HTML5: selectores, fuentes de usuarios, configuraciones, diagramas y pruebas. Proyecto independiente, no afiliado a Sulake.",
+  "author": {
+    "name": "Jose Luis De Avila Mercado",
+    "url": "https://github.com/jose-deavila"
+  },
+  "icon": "./assets/icon.png",
+  "keywords": [
+    "Habbo",
+    "WIRED",
+    "room-automation",
+    "game-logic",
+    "selectors",
+    "circuit-design"
+  ],
+  "license": "MIT"
+}
