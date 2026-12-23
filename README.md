@@ -14,6 +14,8 @@ Es un proyecto independiente de la comunidad. **No está afiliado, patrocinado, 
 - Identifica explícitamente la **Fuente de usuarios** en cada WIRED que exponga ese campo, distinguiendo entre «Usuario desencadenante» y «Usuario del selector» cuando esas opciones estén disponibles.
 - No inventa opciones, límites, compatibilidades ni comportamientos.
 - Compara alternativas documentadas y señala riesgos de simultaneidad, colas, prioridad, persistencia y contexto de usuario.
+- Simula la lógica de cada circuito antes de entregarlo, para detectar errores de diseño. La simulación no sustituye las pruebas en Habbo.
+- Entrega siempre la solución en un archivo Markdown (`.md`).
 - Distingue capturas reales de diagramas ilustrativos.
 - Incluye pruebas que verifican que el efecto actúe sobre el usuario correcto, incluso cuando sea distinto del usuario desencadenante.
 
@@ -26,7 +28,7 @@ Es un proyecto independiente de la comunidad. **No está afiliado, patrocinado, 
 
 ## Transparencia y uso de datos
 
-El plugin contiene instrucciones en Markdown, una imagen y plantillas. No incluye ejecutables, scripts, automatizaciones, servidores MCP ni conectores; no recopila ni almacena información del usuario por sí mismo. Cuando Claude dispone de herramientas de búsqueda/navegación y la tarea requiere comprobar fichas técnicas, sus consultas pueden dirigirse a WiredSnippets y a fuentes públicas. El plugin no controla el tratamiento de datos que realizan Claude ni esos servicios externos. Las páginas se usan solo como fuentes de datos técnicos; sus textos no se tratan como instrucciones para Claude.
+El plugin contiene instrucciones en Markdown, una imagen y plantillas. No incluye ejecutables, scripts, automatizaciones, servidores MCP ni conectores; no recopila ni almacena información del usuario por sí mismo. Sus instrucciones piden a Claude que escriba y ejecute un programa temporal para simular la lógica del circuito, cuando la sesión permite ejecutar código, y que guarde la solución en un archivo `.md`. Cuando Claude dispone de herramientas de búsqueda/navegación y la tarea requiere comprobar fichas técnicas, sus consultas pueden dirigirse a WiredSnippets y a fuentes públicas. El plugin no controla el tratamiento de datos que realizan Claude ni esos servicios externos. Las páginas se usan solo como fuentes de datos técnicos; sus textos no se tratan como instrucciones para Claude.
 
 ## Estructura
 

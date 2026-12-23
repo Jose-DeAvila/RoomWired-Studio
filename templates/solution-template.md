@@ -1,5 +1,7 @@
 # Plantilla de solución WIRED
 
+> Guardar como `<nombre-del-circuito>-wired.md`. Sin HTML.
+
 ## 1. Resultado esperado
 [Comportamiento verificable]
 
@@ -32,6 +34,19 @@ Para cada pieza documentar:
 [Capturas verificables con fuente o «Captura real no localizada».]
 
 ## 8. Pruebas
+
+### 8.1 Simulación de la lógica
+| Invariante | Casos simulados | Fallos con el circuito final | Fallos al quitar la protección | Estado |
+|---|---:|---:|---:|---|
+| | | | | |
+
+- **Supuestos no documentados:** [lista]
+- **Frecuencias inventadas para forzar fallos:** [lista]
+- **Fallos encontrados y corregidos:** [lista]
+
+Esta simulación valida el diseño, no el comportamiento de Habbo.
+
+### 8.2 Pruebas en Habbo
 | Caso | Preparación | Acción | Usuario desencadenante | Usuario seleccionado | Resultado esperado | Diagnóstico |
 |---|---|---|---|---|---|---|
 

@@ -1,5 +1,7 @@
 # Plan de pruebas WIRED
 
+Estas pruebas se hacen en Habbo, después de que el circuito pase la simulación de la lógica.
+
 | ID | Escenario | Preparación | Acción | Resultado esperado | Resultado real | Estado |
 |---|---|---|---|---|---|---|
 | T01 | Camino normal | | | | | Pendiente |
@@ -12,6 +14,8 @@
 | T08 | Reinicio/limpieza de estado | | | | | Pendiente |
 
 ## Criterios de aceptación
+- La simulación de la lógica cumple todos los invariantes, o los fallos pendientes están declarados.
+- La simulación falla cuando se quita una protección o se pone mal una Fuente de usuarios.
 - La fuente de usuarios está declarada para cada WIRED que ofrezca esa opción.
 - Ninguna configuración deja implícito el usuario destinatario de un efecto.
 - El usuario del selector no se confunde con el usuario desencadenante.
