@@ -10,7 +10,7 @@ Es un proyecto independiente de la comunidad. **No está afiliado, patrocinado, 
 
 - Responde siempre en español.
 - Busca los nombres de WIRED tal como aparecen en el cliente oficial en español.
-- Consulta la ficha individual de cada pieza en [WiredSnippets](https://wiredsnippets.com/) y enlaza la fuente.
+- Consulta la ficha individual de cada pieza en WiredSnippets y enlaza la fuente.
 - Identifica explícitamente la **Fuente de usuarios** en cada WIRED que exponga ese campo, distinguiendo entre «Usuario desencadenante» y «Usuario del selector» cuando esas opciones estén disponibles.
 - No inventa opciones, límites, compatibilidades ni comportamientos.
 - Compara alternativas documentadas y señala riesgos de simultaneidad, colas, prioridad, persistencia y contexto de usuario.
@@ -44,4 +44,4 @@ La Skill principal se encuentra bajo `skills/wired-circuit-designer/`.
 
 ## Estado de publicación
 
-Autor: **Jose Luis De Avila Mercado** · GitHub: [jose-deavila](https://github.com/jose-deavila) · Licencia: **MIT**. Para la revisión de Anthropic, el correo de contacto se proporciona en el portal y no se publica dentro de este README. Consulta `PUBLISHING-GUIDE.md` para el proceso de envío.
+Autor: **Jose Luis De Avila Mercado** · GitHub: jose-deavila · Licencia: **MIT**. Para la revisión de Anthropic, el correo de contacto se proporciona en el portal y no se publica dentro de este README. Consulta `PUBLISHING-GUIDE.md` para el proceso de envío.
