@@ -53,7 +53,14 @@ Esta simulación valida el diseño, no el comportamiento de Habbo.
 Incluir una prueba donde el desencadenante y el usuario del selector sean personas distintas.
 
 ## 9. Optimización y alternativas
-[Alternativas documentadas y motivo de elección]
+| Arquitectura | Piezas | Pilas | Variables propias | Efectos que las escriben | Elegida o descartada, y por qué |
+|---|---:|---:|---:|---:|---|
+| Con las mínimas variables | | | | | |
+| Alternativa | | | | | |
+
+| Variable propia | Qué guarda | Por qué no basta con la sala, un furni, un equipo o una variable interna | Qué falla sin ella |
+|---|---|---|---|
+| | | | |
 
 ## 10. Riesgos y límites
 [Concurrencia, alcance, persistencia, selección y contexto de usuario]

@@ -14,6 +14,7 @@ Es un proyecto independiente de la comunidad. **No está afiliado, patrocinado, 
 - Identifica explícitamente la **Fuente de usuarios** en cada WIRED que exponga ese campo, distinguiendo entre «Usuario desencadenante» y «Usuario del selector» cuando esas opciones estén disponibles.
 - No inventa opciones, límites, compatibilidades ni comportamientos.
 - Compara alternativas documentadas y señala riesgos de simultaneidad, colas, prioridad, persistencia y contexto de usuario.
+- Busca la forma más sencilla de montar cada circuito: aprovecha zonas, equipos, estados de furnis y contadores antes de crear variables, y justifica cada una.
 - Simula la lógica de cada circuito antes de entregarlo, para detectar errores de diseño. La simulación no sustituye las pruebas en Habbo.
 - Entrega siempre la solución en un archivo Markdown (`.md`).
 - Distingue capturas reales de diagramas ilustrativos.

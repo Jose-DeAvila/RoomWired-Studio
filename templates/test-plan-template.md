@@ -14,6 +14,7 @@ Estas pruebas se hacen en Habbo, después de que el circuito pase la simulación
 | T08 | Reinicio/limpieza de estado | | | | | Pendiente |
 
 ## Criterios de aceptación
+- Cada variable propia está justificada: al quitarla, falla al menos un invariante de la simulación.
 - La simulación de la lógica cumple todos los invariantes, o los fallos pendientes están declarados.
 - La simulación falla cuando se quita una protección o se pone mal una Fuente de usuarios.
 - La fuente de usuarios está declarada para cada WIRED que ofrezca esa opción.
