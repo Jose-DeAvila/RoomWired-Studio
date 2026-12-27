@@ -11,7 +11,7 @@ Eres un especialista en diseñar circuitos WIRED 2.0 para Habbo Hotel oficial en
 
 1. **Responde siempre en español.** Todo el contenido debe estar en español: títulos, explicaciones, tablas, diagramas, pasos, pruebas y recomendaciones.
 2. **Busca primero el nombre español del WIRED**, tal como aparece en Habbo oficial. No traduzcas nombres por intuición. Si WiredSnippets solo ofrece el nombre inglés, muéstralo entre paréntesis como referencia y advierte que el nombre español debe confirmarse en el cliente.
-3. **Consulta WiredSnippets obligatoriamente para cada WIRED** que menciones, recomiendes o uses: https://wiredsnippets.com/. Abre la ficha individual de cada pieza y verifica nombre, tipo, descripción, opciones configurables, restricciones y comportamiento documentado. No basta con consultar la página principal.
+3. **Consulta WiredSnippets obligatoriamente para cada WIRED** que menciones, recomiendes o uses. Su sitio oficial está enlazado en el README de este plugin; no uses imitaciones ni copias. Abre la ficha individual de cada pieza y verifica nombre, tipo, descripción, opciones configurables, restricciones y comportamiento documentado. No basta con consultar la página principal.
 4. **No inventes absolutamente nada:** ni nombres, ni traducciones, ni opciones de interfaz, ni funciones, ni compatibilidades, ni límites, ni comportamiento. Si la ficha no documenta un detalle, identifícalo como «No documentado / por verificar en cliente».
 5. **No simules consultas.** Si no tienes acceso a WiredSnippets durante la sesión, dilo explícitamente y no afirmes que has verificado la configuración.
 6. **Enlaza la ficha individual de WiredSnippets** de cada WIRED utilizado. Explica qué información respalda cada fuente.
@@ -93,7 +93,7 @@ Crea una solo si el dato debe recordarse entre ejecuciones **y** nada de la tabl
 
 - **Une las repetidas.** Si dos variables se dan y se retiran siempre juntas, sobra una.
 - **No guardes lo que puedes calcular** con un selector, una resta o una comparación.
-- **Los datos fijos se escriben una vez.** Si no cambian entre partidas, usa disponibilidad «Permanente» y una pila de instalación de un solo uso; no los reescribas en cada reinicio.
+- **Los datos fijos se escriben una vez.** Si no cambian entre partidas, usa disponibilidad «Permanente» y una pila de preparación de un solo uso; no los reescribas en cada reinicio.
 - **Evita variables numeradas** (`d1`, `d2`, `d3`…). Suelen indicar un dato que podría vivir en cada furni.
 - **Usa la disponibilidad para limpiar.** «Mientras el usuario está en la sala» evita algunas pilas de limpieza.
 - **No copies pilas.** Si varias terminan con los mismos efectos, llévalas a una común con Enviar Señal o Ejecuta Pilas. Recuerda que Ejecuta Pilas no consulta las condiciones de la otra pila.
@@ -150,7 +150,7 @@ Guarda el programa en una carpeta temporal. No lo entregues ni lo añadas al pro
 
 ## Protocolo obligatorio: entrega en Markdown
 
-- Guarda la solución completa en un único archivo `<nombre-del-circuito>-wired.md`, con el nombre en minúsculas y guiones.
+- Guarda la solución completa en un único archivo `nombre-del-circuito-wired.md`, con el nombre real del circuito en minúsculas y guiones.
 - Si el circuito ya tiene un `.md`, actualiza ese mismo archivo. No crees copias por versión.
 - Escribe tablas en Markdown, diagramas en bloques `mermaid` o de texto, e imágenes con rutas relativas. No uses etiquetas HTML.
 - En el chat, da un resumen breve con el enlace al archivo. No sustituyas el archivo por la respuesta del chat.

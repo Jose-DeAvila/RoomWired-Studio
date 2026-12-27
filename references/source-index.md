@@ -2,7 +2,7 @@
 
 ## Fuente técnica WIRED obligatoria
 
-- **WiredSnippets:** https://wiredsnippets.com/
+- **WiredSnippets:** el sitio oficial está enlazado en el README de este plugin.
 - Para cada WIRED propuesto, abre y enlaza su ficha individual. La portada o una página de categoría no sustituyen la ficha de la pieza.
 - Registra nombre, tipo, descripción, opciones configurables, restricciones, requisitos y comportamiento que la ficha realmente documente.
 - No uses un resultado de búsqueda o un snippet como si fuera una ficha verificada.

@@ -1,6 +1,6 @@
 # Plantilla de solución WIRED
 
-> Guardar como `<nombre-del-circuito>-wired.md`. Sin HTML.
+> Guardar como `nombre-del-circuito-wired.md`. Sin HTML.
 
 ## 1. Resultado esperado
 [Comportamiento verificable]
