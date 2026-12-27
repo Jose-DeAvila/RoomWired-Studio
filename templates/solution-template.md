@@ -1,6 +1,6 @@
 # Plantilla de solución WIRED
 
-> Guardar como `nombre-del-circuito-wired.md`. Sin HTML.
+> Guardar en un archivo Markdown con el nombre del circuito seguido de «wired», en minúsculas y con guiones. Sin HTML.
 
 ## 1. Resultado esperado
 [Comportamiento verificable]

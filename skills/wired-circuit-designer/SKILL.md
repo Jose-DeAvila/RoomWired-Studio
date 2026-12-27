@@ -150,7 +150,7 @@ Guarda el programa en una carpeta temporal. No lo entregues ni lo añadas al pro
 
 ## Protocolo obligatorio: entrega en Markdown
 
-- Guarda la solución completa en un único archivo `nombre-del-circuito-wired.md`, con el nombre real del circuito en minúsculas y guiones.
+- Guarda la solución completa en un único archivo Markdown. Nómbralo con el nombre real del circuito seguido de «wired», en minúsculas y con guiones, y con la extensión `.md`.
 - Si el circuito ya tiene un `.md`, actualiza ese mismo archivo. No crees copias por versión.
 - Escribe tablas en Markdown, diagramas en bloques `mermaid` o de texto, e imágenes con rutas relativas. No uses etiquetas HTML.
 - En el chat, da un resumen breve con el enlace al archivo. No sustituyas el archivo por la respuesta del chat.
